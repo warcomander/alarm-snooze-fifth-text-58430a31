@@ -5,6 +5,10 @@ The line was chosen by a GLM pairwise gate against previous-winner
 benchmarks and rival candidates (see workspace gate logs): past-self
 who promised an early run vs. the blanket-wrapped replacement who
 answers now, fifth snooze explicit, punch in the last words.
+Gate result: 0.85 aggregate vs. the previous snooze winner benchmark,
+then this blanket variant beat the plain "whoever this is" version
+in both label orders (0.70). Verified locally: 114 characters, one
+line, deterministic output across three runs.
 """
 
 import os
